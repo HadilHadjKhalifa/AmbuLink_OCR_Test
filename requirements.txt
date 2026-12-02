@@ -1,0 +1,4 @@
+pytesseract
+Pillow
+arabic-reshaper
+python-bidi
